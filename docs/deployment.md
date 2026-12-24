@@ -237,8 +237,8 @@ bun run storage:orphans
 
 Run the **Release** GitHub Action on `main`. The default `auto` bump uses
 Conventional Commits and `cliff.toml`; `patch`, `minor`, and `major` are
-explicit overrides. Features bump minor, breaking changes bump major, and
-other changes bump patch. Automatic mode skips changes excluded by the
+explicit overrides. Features bump minor, breaking changes bump major (minor before 1.0),
+and other changes bump patch. Automatic mode skips changes excluded by the
 changelog configuration. The first automatic release is `v0.1.0`; explicit
 bumps start from `v0.0.0`.
 
